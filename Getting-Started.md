@@ -5,7 +5,7 @@ Taper la commande suivantes :
 
 `sudi vi /etc/apache2/extra/httpd-vhosts.conf`
 
-Ajouter les lignes suivantes à votre _httpd-vhosts.conf
+Ajouter les lignes suivantes à votre _httpd-vhosts.conf en modifiant bien le chemin :
 
     <VirtualHost *:80>
      DocumentRoot "/Users/iem/Desktop/Pokecards/webservice/web"
