@@ -20,3 +20,9 @@ Ajouter les lignes suivantes à votre _httpd-vhosts.conf en modifiant bien le ch
          Require all granted
      </Directory>
     </VirtualHost>
+
+## /etc/hosts
+
+Ajouter les lignes suivantes :
+
+`127.0.0.1     pokecards.local`
