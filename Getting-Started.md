@@ -1,7 +1,7 @@
 # Configuration Apache
 ## httpd-vhosts.conf
 
-Taper la commande suivantes :
+Taper la commande suivante :
 
 `sudi vi /etc/apache2/extra/httpd-vhosts.conf`
 
@@ -22,6 +22,10 @@ Ajouter les lignes suivantes à votre _httpd-vhosts.conf en modifiant bien le ch
     </VirtualHost>
 
 ## /etc/hosts
+
+Taper la commande suivante :
+
+`sudo vi /etc/hosts`
 
 Ajouter les lignes suivantes :
 
