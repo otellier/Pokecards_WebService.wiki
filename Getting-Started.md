@@ -3,18 +3,18 @@
 
 Taper la commande suivante :
 
-`sudi vi /etc/apache2/extra/httpd-vhosts.conf`
+`sudo vi /etc/apache2/extra/httpd-vhosts.conf`
 
 Ajouter les lignes suivantes à votre _httpd-vhosts.conf en modifiant bien le chemin :
 
     <VirtualHost *:80>
-     DocumentRoot "/Users/iem/Desktop/Pokecards/webservice/web"
+     DocumentRoot "/Users/iem/Desktop/Pokecards/Pokecards_WebService/web"
      ServerName pokecards.local
      ServerAlias pokecrads.local
      DirectoryIndex index.php
-     ErrorLog "/Users/iem/Desktop/Pokecards/webservice/var/logs/error.log"
-     CustomLog "/Users/iem/Desktop/Pokecards/webservice/var/logs/acces.log" common
-     <Directory "/Users/iem/Desktop/Pokecards/webservice/web">
+     ErrorLog "/Users/iem/Desktop/Pokecards/Pokecards_WebService/var/logs/error.log"
+     CustomLog "/Users/iem/Desktop/Pokecards/Pokecards_WebService/var/logs/acces.log" common
+     <Directory "/Users/iem/Desktop/Pokecards/Pokecards_WebService/web">
          Allow from all
          AllowOverride None
          Require all granted
