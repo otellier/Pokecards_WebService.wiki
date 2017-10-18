@@ -29,4 +29,4 @@ Taper la commande suivante :
 
 Ajouter les lignes suivantes :
 
-`127.0.0.1     pokecards.local`
+`127.0.0.1    pokecards.local`
