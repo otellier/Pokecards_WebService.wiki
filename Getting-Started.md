@@ -10,7 +10,7 @@ Ajouter les lignes suivantes à votre _httpd-vhosts.conf en modifiant bien le ch
     <VirtualHost *:80>
      DocumentRoot "/Users/iem/Desktop/Pokecards/Pokecards_WebService/web"
      ServerName pokecards.local
-     ServerAlias pokecrads.local
+     ServerAlias pokecards.local
      DirectoryIndex index.php
      ErrorLog "/Users/iem/Desktop/Pokecards/Pokecards_WebService/var/logs/error.log"
      CustomLog "/Users/iem/Desktop/Pokecards/Pokecards_WebService/var/logs/acces.log" common
