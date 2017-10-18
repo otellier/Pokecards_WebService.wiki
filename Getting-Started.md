@@ -1,8 +1,12 @@
 # Configuration Apache
 ## httpd-vhosts.conf
-Taper la commande suivantes 
+
+Taper la commande suivantes :
+
 `sudi vi /etc/apache2/extra/httpd-vhosts.conf`
-Ajouter les lignes suivantes à votre _httpd-vhosts.conf_
+
+Ajouter les lignes suivantes à votre _httpd-vhosts.conf
+
     <VirtualHost *:80>
      DocumentRoot "/Users/iem/Desktop/Pokecards/webservice/web"
      ServerName pokecards.local
