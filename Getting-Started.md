@@ -13,8 +13,8 @@ Ajouter les lignes suivantes à votre _httpd-vhosts.conf en modifiant bien le ch
      ServerAlias pokecrads.local
      DirectoryIndex index.php
      ErrorLog "/Users/iem/Desktop/Pokecards/webservice/var/logs/error.log"
-     CustomLog "/Users/iem/Desktop/Pokecards/webservice/directory/var/logs/acces.log" common
-     <Directory "/Users/iem/Desktop/Pokecards/webservice/directory/web">
+     CustomLog "/Users/iem/Desktop/Pokecards/webservice/var/logs/acces.log" common
+     <Directory "/Users/iem/Desktop/Pokecards/webservice/web">
          Allow from all
          AllowOverride None
          Require all granted
@@ -30,3 +30,9 @@ Taper la commande suivante :
 Ajouter les lignes suivantes :
 
 `127.0.0.1    pokecards.local`
+
+### Vérification du fichier
+
+    $ > sudo apachectl configtest
+    Syntax OK
+    $ > sudo apachectl (re)start
