@@ -1,1 +1,18 @@
-Welcome to the PokeCards wiki!
+# Configuration Apache
+## httpd-vhosts.conf
+Taper la commande suivantes 
+`sudi vi /etc/apache2/extra/httpd-vhosts.conf`
+Ajouter les lignes suivantes à votre _httpd-vhosts.conf_
+    <VirtualHost *:80>
+     DocumentRoot "/Users/iem/Desktop/Pokecards/webservice/web"
+     ServerName pokecards.local
+     ServerAlias pokecrads.local
+     DirectoryIndex index.php
+     ErrorLog "/Users/iem/Desktop/Pokecards/webservice/var/logs/error.log"
+     CustomLog "/Users/iem/Desktop/Pokecards/webservice/directory/var/logs/acces.log" common
+     <Directory "/Users/iem/Desktop/Pokecards/webservice/directory/web">
+         Allow from all
+         AllowOverride None
+         Require all granted
+     </Directory>
+    </VirtualHost>
