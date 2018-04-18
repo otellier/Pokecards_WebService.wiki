@@ -15,10 +15,9 @@ One of the following scopes are required to execute this request:
 {{/foreach}}
 
 ### POST Request
-
-```
+`
 /user
-``
+`
 ### Header de la requète :
 
 | Paramètre | Type | Description |
