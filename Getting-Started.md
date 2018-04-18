@@ -1,7 +1,17 @@
-Install Homebrew
+# Installation de l'environnement
+## Node js
 
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+Veuillez d'abord installer [Node js](https://nodejs.org/fr/)
 
-Install npm
+## Récupération du projet
 
-brew install npm
+Ensuite cloner ou télécharger le projet depuis la branche : [/dev](https://github.com/otellier/Pokecards_WebService/)
+ 
+Ouvrez un terminal dans le dossier du projet et executez la commande suivante :
+`
+npm install
+`
+Et enfin la commande permettant de lancer le serveur Node js : 
+`
+node start.js
+`
