@@ -7,6 +7,7 @@ Url de base :
 `
 POST: /user
 `
+
 Permet la création d'un nouveau compte utilisateur.
 
 ### Header de la requète :
@@ -27,10 +28,6 @@ Permet la création d'un nouveau compte utilisateur.
 	"token": 123456789
 }
 ```
-
-
-
-
 #### Succès
 
 ```json
@@ -44,6 +41,7 @@ Permet la création d'un nouveau compte utilisateur.
 `
 GET: /user/:token
 `
+
 Permet à l'utilisateur de se connecter : renvoie les différentes informations du compte.
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -99,6 +97,7 @@ Renvoie la liste de tout les pokémons.
 `
 GET: /pokemon/list/:token
 `
+
 Renvoie la liste de tout les pokémons de l'utilisateur.
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -119,6 +118,7 @@ Renvoie la liste de tout les pokémons de l'utilisateur.
 `
 GET: /pokemon/details/:id
 `
+
 Renvoie les détails d'un pokémon ainsi que l'image de sa carte (grâce à l'API: https://pokemontcg.io).
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -138,6 +138,7 @@ Renvoie les détails d'un pokémon ainsi que l'image de sa carte (grâce à l'AP
 `
 GET: /pokemon/details/:id/:token
 `
+
 Renvoie les détails d'un pokémon de l'utilisateur ainsi que le nombre de fois que l'utilisateur possède ce pokémon.
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -159,6 +160,7 @@ Renvoie les détails d'un pokémon de l'utilisateur ainsi que le nombre de fois 
 `
 GET: /pokemon/booster/:generation/:token
 `
+
 Permet à l'utilisateur d'acheter un booster de 5 cartes aléatoires d'une génération de Pokémon choisit.
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
