@@ -1,8 +1,6 @@
 ## Schéma de la base de données
 
-![Schéma de la base de données](https://gyazo.com/eece3c0789e63d52f83ebbce44eee23f)
-
-[Image de la BDD](https://gyazo.com/eece3c0789e63d52f83ebbce44eee23f)
+[Schéma de la base de données](https://gyazo.com/eece3c0789e63d52f83ebbce44eee23f)
 
 ## Explication
 
