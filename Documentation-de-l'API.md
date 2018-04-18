@@ -17,10 +17,12 @@ Permet la création d'un nouveau compte utilisateur.
 |Content-Type|application/json||
 
 ### Body de la requête
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
 |username|string|Le nom de l'utilisateur qui est aussi récupéré directement depuis l'API Facebook|
+
 #### Example
 ```json
 {
@@ -43,6 +45,7 @@ GET: /user/:token
 `
 
 Permet à l'utilisateur de se connecter : renvoie les différentes informations du compte.
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
@@ -99,6 +102,7 @@ GET: /pokemon/list/:token
 `
 
 Renvoie la liste de tout les pokémons de l'utilisateur.
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
@@ -120,6 +124,7 @@ GET: /pokemon/details/:id
 `
 
 Renvoie les détails d'un pokémon ainsi que l'image de sa carte (grâce à l'API: https://pokemontcg.io).
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |id|integer|L'id d'un pokémon|
@@ -140,10 +145,12 @@ GET: /pokemon/details/:id/:token
 `
 
 Renvoie les détails d'un pokémon de l'utilisateur ainsi que le nombre de fois que l'utilisateur possède ce pokémon.
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |id|integer|L'id d'un pokémon|
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
+
 #### Exemple
 
 ```json
@@ -162,10 +169,12 @@ GET: /pokemon/booster/:generation/:token
 `
 
 Permet à l'utilisateur d'acheter un booster de 5 cartes aléatoires d'une génération de Pokémon choisit.
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |generation|integer|Numéro de la génération Pokémon voulu|
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
+
 #### Exemple
 
 ```json
@@ -210,11 +219,13 @@ Permet la création d'un nouvel échange.
 |Content-Type|application/json||
 
 ### Body de la requête
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
 |pokemon_proposed|integer|Id d'un pokémon de l'utilisateur|
 |pokemon_wanted|integer|Id d'un pokémon voulu|
+
 #### Example
 ```json
 {
@@ -245,10 +256,12 @@ Permet d'accepter un échange. Vérifie le token de l'utilisateur, si l'échange
 |Content-Type|application/json||
 
 ### Body de la requête
+
 | Paramètre | Type | Description |
 | ------------- | ------------- | ------------- |
 |token|integer|Le token Facebook obtenu via la connection à l'API de Facebook|
 |id_exchange|integer|Id d'un échange|
+
 #### Example
 ```json
 {
