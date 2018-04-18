@@ -19,4 +19,6 @@ Et enfin la commande permettant de lancer le serveur Node js :
 node start.js
 `
 
+## Base de données
+
 Pour finir pensez à créer la base de données SQL, pour plus de détails sur le schéma de celle-ci rendez vous dans la section : [Base de données](https://github.com/otellier/Pokecards_WebService/wiki/Base-de-donn%C3%A9es)
